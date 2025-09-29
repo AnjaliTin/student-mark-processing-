@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Mark Processing</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Student Mark Processing</h1>
+    <div class="form">
+      <form id="studentForm">
+        <div class="grid-2">
+          <div class="field"><label for="rollNumber">Roll Number</label><input id="rollNumber" name="rollNumber" type="text" required /></div>
+          <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required /></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required /></div>
+        </div>
+        <div class="grid-2">
+          <div class="field"><label for="sub1">Subject 1</label><input id="sub1" name="sub1" type="number" min="0" max="100" required /></div>
+          <div class="field"><label for="sub2">Subject 2</label><input id="sub2" name="sub2" type="number" min="0" max="100" required /></div>
+          <div class="field"><label for="sub3">Subject 3</label><input id="sub3" name="sub3" type="number" min="0" max="100" required /></div>
+          <div class="field"><label for="sub4">Subject 4</label><input id="sub4" name="sub4" type="number" min="0" max="100" required /></div>
+          <div class="field"><label for="sub5">Subject 5</label><input id="sub5" name="sub5" type="number" min="0" max="100" required /></div>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:8px; align-items:center;">
+          <button type="submit">Submit</button>
+          <a class="small" href="/">← Back</a>
+        </div>
+      </form>
+      <div id="studentResult" class="result" style="display:none;"></div>
+    </div>
+  </div>
+  <script src="/student.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payroll Management</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Payroll Management</h1>
+    <div class="form">
+      <form id="payrollForm">
+        <div class="grid-2">
+          <div class="field"><label for="employeeId">Employee ID</label><input id="employeeId" name="employeeId" type="text" required /></div>
+          <div class="field"><label for="empEmail">Email</label><input id="empEmail" name="empEmail" type="email" required /></div>
+          <div class="field"><label for="empPhone">Phone</label><input id="empPhone" name="empPhone" type="tel" required /></div>
+        </div>
+        <div class="grid-2">
+          <div class="field"><label for="basic">Basic</label><input id="basic" name="basic" type="number" min="0" step="0.01" required /></div>
+          <div class="field"><label for="hra">HRA</label><input id="hra" name="hra" type="number" min="0" step="0.01" required /></div>
+          <div class="field"><label for="da">DA</label><input id="da" name="da" type="number" min="0" step="0.01" required /></div>
+          <div class="field"><label for="otherAllowance">Other Allowance</label><input id="otherAllowance" name="otherAllowance" type="number" min="0" step="0.01" value="0" /></div>
+          <div class="field"><label for="pf">PF (Deduction)</label><input id="pf" name="pf" type="number" min="0" step="0.01" value="0" /></div>
+          <div class="field"><label for="tax">Tax (Deduction)</label><input id="tax" name="tax" type="number" min="0" step="0.01" value="0" /></div>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:8px; align-items:center;">
+          <button type="submit">Calculate</button>
+          <a class="small" href="/">← Back</a>
+        </div>
+      </form>
+      <div id="payrollResult" class="result" style="display:none;"></div>
+    </div>
+  </div>
+  <script src="/payroll.js"></script>
+</body>
+</html>
